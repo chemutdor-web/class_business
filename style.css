@@ -54,13 +54,14 @@ h2{
 }
 h3{
     color: blue;
-    text-align: center;}
+    text-align: center;
+text-decoration: underline;}
     p{
         text-align: center;
     }
     #foot{
-        background-color: green;
-        padding: 30px;
+        background-color: brown;
+        padding: 35px;
     }
 
 
