@@ -6,7 +6,7 @@ background-color:beige;
     display:flex;
     justify-content: space-between;
     align-items: center;
-    background-color:beige;
+    background-color:burlywood
 }
 .logoimg{
     display:grid;
@@ -51,7 +51,7 @@ h2{
 .center{
     display:block;
     margin:auto;
-    align-items: center;
+    
 }
 h3{
     color: blue;
@@ -61,7 +61,7 @@ text-decoration: underline;}
         text-align: center;
     }
     #foot{
-        background-color: brown;
+        background-color: burlywood;
         padding: 35px;
     }
 
